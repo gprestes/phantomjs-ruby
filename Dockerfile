@@ -1,4 +1,4 @@
-FROM ruby:4.0.10
+FROM ruby:4.1.0
 
 RUN apt-get -qq update && apt-get -qqy install --no-install-recommends \
     build-essential=12.12 \
